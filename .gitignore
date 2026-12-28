@@ -1,0 +1,8 @@
+/target
+vision/.venv
+**/__pycache__
+*.pyc
+.pytest_cache
+webext/node_modules
+webext/dist
+*.task

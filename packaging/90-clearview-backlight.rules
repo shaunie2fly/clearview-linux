@@ -1,0 +1,5 @@
+# Optional udev rule granting members of the `video` group direct write access
+# to laptop backlight sysfs brightness (avoids needing logind/brightnessctl).
+# Install: sudo cp packaging/90-clearview-backlight.rules /etc/udev/rules.d/
+#          sudo udevadm control --reload-rules && sudo udevadm trigger --subsystem-match=backlight
+ACTION=="add", SUBSYSTEM=="backlight", RUN+="/bin/chgrp video /sys/class/backlight/%k/brightness", RUN+="/bin/chmod g+w /sys/class/backlight/%k/brightness"

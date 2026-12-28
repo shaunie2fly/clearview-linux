@@ -1,0 +1,16 @@
+{
+  "name": "clearview-webext",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/optics.test.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.328",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}
